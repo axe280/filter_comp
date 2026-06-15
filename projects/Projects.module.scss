@@ -1,0 +1,46 @@
+@import '@/styles/variables/common.scss';
+
+.wrapp {
+  margin-top: 64px;
+
+  @media (min-width: $bp-min-laptop) {
+    margin-top: 80px;
+  }
+}
+
+.grid {
+  display: grid;
+  gap: 24px;
+
+  @media (min-width: $bp-min-tablet) {
+    grid-template-columns: repeat(2, 1fr);
+    gap: 18px;
+  }
+
+  @media (min-width: $bp-min-md) {
+    grid-template-columns: 1fr;
+    gap: 32px;
+  }
+}
+
+.reverse_card {
+  @media (min-width: $bp-min-md) {
+    border: 1px solid $c-medium;
+    border-end-start-radius: var(--radius-default);
+  }
+}
+
+.def_card {
+  @media (min-width: $bp-min-md) {
+    border-end-end-radius: var(--radius-default);
+    border: 1px solid $c-medium;
+  }
+}
+
+.head {
+  padding-bottom: 32px;
+
+  @media (min-width: $bp-min-md) {
+    padding-bottom: 48px;
+  }
+}
